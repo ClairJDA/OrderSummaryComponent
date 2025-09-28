@@ -25,7 +25,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [here](https://your-live-site-url.com)
+- Live Site URL: [here](https://order-summary-component-tau-beige.vercel.app/)
 
 ### Built with
 
