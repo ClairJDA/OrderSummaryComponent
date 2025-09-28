@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Primary Colors */
+  --blue-100: hsl(225, 100%, 94%);
+  --blue-700: hsl(245, 75%, 52%);
+
+  /* Neutral Colors */
+  --blue-50: hsl(225, 100%, 98%);
+  --gray-600: hsl(224, 23%, 55%);
+  --blue-950: hsl(223, 47%, 23%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary-100: var(--blue-100);
+  --color-primary-700: var(--blue-700);
+  --color-neutral-50: var(--blue-50);
+  --color-neutral-600: var(--gray-600);
+  --color-neutral-950: var(--blue-950);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-red-hat-display: var(--font-red-hat-display);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html {
+  height: 100%;
+  background-color: var(--blue-100);
+  color-scheme: light dark;
+}
+
+body {
+  min-height: 100dvh;
+  color: var(--foreground);
+  font-family: var(--font-red-hat-display), Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.pattern-bg {
+  @apply bg-[url('../public/images/pattern-background-mobile.svg')] bg-no-repeat bg-[length:100%_30%]
+  lg:bg-[url('../public/images/pattern-background-desktop.svg')] lg:bg-no-repeat lg:bg-[length:100%_50%];
+}
+
+.hero-image {
+  @apply bg-[url('../public/images/illustration-hero.svg')] bg-no-repeat bg-[length:100%_100%] w-full h-48
+  lg:bg-[url('../public/images/illustration-hero.svg')] lg:bg-no-repeat lg:bg-[length:100%_100%] lg:h-60;
+}
